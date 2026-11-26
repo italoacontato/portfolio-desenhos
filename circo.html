@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+
+<!-- HEAD -->
+
+<head>
+
+    <!-- CONFIGURAÇÕES BÁSICAS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO - GOOGLE -->
+    <title>O Circo | ITA Portfólio - Arte, Terror e Ilustração</title>
+
+    <meta name="description"
+        content="Entre no universo de O Circo, projeto artístico de ITA inspirado no circo do século XIX. Conheça personagens autorais, ilustrações de terror, gore e estranheza corporal.">
+
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Italo Alves">
+    <meta name="language" content="Português">
+
+    <meta name="keywords"
+        content="O Circo, ITA, Italo Alves, circo macabro, circo de terror, arte de terror, ilustração dark, gore, freak show, personagens autorais, desenhos de terror, arte circense, circo século XIX, ilustração artística">
+
+    <meta name="theme-color" content="#000000">
+
+    <!-- OPEN GRAPH - REDES SOCIAIS -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="O Circo | ITA Portfólio">
+    <meta property="og:description"
+        content="Conheça O Circo, uma série de ilustrações autorais inspirada no universo circense do século XIX, explorando o terror, o gore e personagens extraordinários.">
+    <meta property="og:image" content="img/circo/moldura.webp">
+    <meta property="og:image:alt" content="Projeto artístico O Circo - ITA">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="ITA Portfólio">
+
+    <!-- TWITTER / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="O Circo | ITA Portfólio">
+    <meta name="twitter:description"
+        content="Explore o universo macabro de O Circo, projeto de ilustração autoral de ITA.">
+    <meta name="twitter:image" content="img/circo/moldura.webp">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/webp" href="img/logo.webp">
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="public/circo.css">
+
+</head>
+
+
+<body>
+
+    <!-- CIRCO - MENU -->
+
+    <nav class="menu" id="menu">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/logo_footer.webp" alt="Meu logo">
+            </a>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <i class="bi bi-list"></i>
+        </button>
+
+        <div class="menu-overlay" id="menu-overlay"></div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">INÍCIO</a></li>
+            <li><a href="index.html#avatar">AVATAR</a></li>
+        </ul>
+
+        <div class="nav-extra">
+            <a href="https://wa.me/5511917717648?text=Olá%21%20Vim%20pelo%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20seus%20trabalhos."
+                target="_blank" class="btn-contato">CONTATO</a>
+        </div>
+
+    </nav>
+
+    <!-- CIRCO -->
+
+    <section class="circo-section" id="circo">
+
+        <div class="circo-topo">
+            <a href="index.html#">
+                <img src="img/circo/cabana.webp" alt="Ícone Tenda de Circo" class="circo-icone">
+            </a>
+        </div>
+        <div class="circo-card-principal">
+
+            <h2 class="circo-titulo">O CIRCO</h2>
+
+            <div class="circo-texto-conteudo" id="circo-texto-conteudo">
+
+                <p class="circo-texto">
+                    <span>O Circo</span> é uma série de obras inspirada no universo circense do século XIX, explorando o
+                    terror, o gore e a estranheza corporal. Os desenhos retratam integrantes de uma trupe itinerante,
+                    como palhaços, mágicos, videntes, gêmeos siameses e híbridos entre humanos e animais.
+                </p>
+
+                <p class="circo-texto">
+                    A inspiração surgiu do medo de palhaços que carregava desde a infância e da quarta temporada de
+                    American Horror Story: Freak Show (2014), que despertou meu interesse pelas histórias e figuras
+                    misteriosas do universo circense.
+                </p>
+
+                <p class="circo-texto">
+                    O projeto também marcou uma transformação pessoal: ajudou-me a superar esse medo, aprofundar minha
+                    paixão pelo desenho e desenvolver novas técnicas e estilos.
+                </p>
+
+                <p class="circo-texto">
+                    Atualmente, a série conta com 12 obras finalizadas, que tenho o prazer de apresentar a vocês. </p>
+
+
+            </div>
+
+            <button class="circo-ler-mais" id="circo-ler-mais" aria-expanded="false">
+                Ler mais
+                <i class="bi bi-chevron-down"></i>
+            </button>
+
+        </div>
+
+        <div class="circo-grid" id="circo-grid"></div>
+
+        <div class="lightbox" id="circo-lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+
+            <button class="lightbox-close" id="circo-lightbox-close" aria-label="Fechar imagem">
+                <i class="bi bi-x-lg"></i>
+            </button>
+
+            <img class="lightbox-img" id="circo-lightbox-img" src="" alt="Personagem expandido">
+
+        </div>
+
+    </section>
+
+    <!-- CIRCO - FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-logo">
+            <a href="index.html">
+                <img src="img/logo_footer.webp" alt="Logo do Portfólio">
+            </a>
+        </div>
+
+        <div class="footer-centro">
+            <p>&copy; <span id="ano-atual"></span> - Todos os direitos reservados</p>
+        </div>
+
+        <div class="footer-redes">
+
+            <a href="https://wa.me/5511917717648?text=Olá%21%20Vim%20pelo%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20seus%20trabalhos."
+                aria-label="WhatsApp" target="_blank">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+
+            <a href="https://www.instagram.com/desenhita_/" aria-label="Instagram" target="_blank">
+                <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="https://br.pinterest.com/theitaaa/" aria-label="Pinterest" target="_blank">
+                <i class="bi bi-pinterest"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- CIRCO - JAVASCRIPT -->
+    <script src="circo.js" defer></script>
+
+</body>
+
+</html>

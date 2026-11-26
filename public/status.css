@@ -1,0 +1,293 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-color-red: #B92020;
+    --font-color-red-light: #E42525;
+    --background-black: #000000;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--background-black);
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* PÁGINA PRINCIPAL */
+
+.status-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 100px 20px 80px;
+    text-align: center;
+}
+
+/* EFEITO DE FUNDO */
+
+.status-page::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background-color: var(--font-color-red);
+    opacity: 0.10;
+    filter: blur(140px);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* LOGO */
+
+.status-logo {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+}
+
+.status-logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.status-logo img:hover {
+    transform: scale(1.08);
+}
+
+/* CONTEÚDO */
+
+.status-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* IDENTIFICAÇÃO */
+
+.status-label {
+    color: var(--font-color-red-light);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+/* ERRO 404 */
+
+.erro-numero {
+    font-size: clamp(110px, 22vw, 220px);
+    font-weight: 900;
+    line-height: 1;
+    color: var(--font-color-red);
+    text-shadow: 0 0 35px rgba(185, 32, 32, 0.25);
+    letter-spacing: -10px;
+}
+
+.status-content h2 {
+    font-size: clamp(20px, 4vw, 30px);
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+/* MANUTENÇÃO */
+
+.manutencao-icon {
+    width: 100px;
+    height: 100px;
+    border: 2px solid var(--font-color-red);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+    color: var(--font-color-red-light);
+    font-size: 45px;
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+.manutencao-page h1 {
+    font-size: clamp(23px, 4vw, 36px);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+/* TEXTOS */
+
+.status-content p {
+    max-width: 520px;
+    color: #bdbdbd;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.status-content .manutencao-destaque {
+    color: var(--font-color-red-light);
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+/* BOTÕES */
+
+.status-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 28px;
+    margin-top: 35px;
+
+    background-color: var(--font-color-red);
+    color: #ffffff;
+
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    border: 1px solid var(--font-color-red);
+    border-radius: 4px;
+
+    transition: 0.3s ease;
+}
+
+.status-button:hover {
+    background-color: transparent;
+    color: var(--font-color-red-light);
+    border-color: var(--font-color-red-light);
+    transform: translateY(-3px);
+}
+
+/* RODAPÉ */
+
+.status-footer {
+    position: absolute;
+    bottom: 25px;
+    width: 100%;
+    padding: 0 15px;
+}
+
+.status-footer p {
+    color: #666666;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .status-page {
+        padding: 100px 25px 90px;
+    }
+
+    .status-logo {
+        top: 20px;
+        left: 20px;
+    }
+
+    .status-logo img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .status-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .erro-numero {
+        letter-spacing: -5px;
+    }
+
+    .status-content h2 {
+        font-size: 21px;
+    }
+
+    .manutencao-icon {
+        width: 80px;
+        height: 80px;
+        font-size: 35px;
+    }
+
+    .manutencao-page h1 {
+        font-size: 24px;
+    }
+
+    .status-content p {
+        font-size: 13px;
+    }
+
+    .status-button {
+        padding: 12px 22px;
+        font-size: 11px;
+    }
+
+    .status-footer p {
+        font-size: 8px;
+    }
+}
+
+@media (max-width: 375px) {
+
+    .status-content h2 {
+        font-size: 18px;
+    }
+
+    .manutencao-page h1 {
+        font-size: 21px;
+    }
+
+    .status-content p {
+        font-size: 12px;
+    }
+
+    .status-label {
+        font-size: 8px;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
