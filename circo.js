@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
             alt: "A MÁGICA"
         },
         {
-            nome: "MOLLY E DOTTY, SIAMESAS",
+            nome: "MOLLY E DOTTY",
             ano: "2021",
             src: "img/circo/6-MOLLY.webp",
             alt: "MOLLY E DOTTY"
@@ -276,5 +276,34 @@ document.addEventListener("DOMContentLoaded", () => {
     if (anoAtual) {
         anoAtual.textContent = new Date().getFullYear();
     }
+
+});
+
+// ========================================
+// BOTÃO VOLTAR AO TOPO
+// ========================================
+
+const btnTopo = document.getElementById("btn-topo");
+
+// Mostrar ou esconder o botão ao rolar a página
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 300) {
+        btnTopo.classList.add("visivel");
+    } else {
+        btnTopo.classList.remove("visivel");
+    }
+
+});
+
+// Voltar ao topo suavemente
+
+btnTopo.addEventListener("click", () => {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
 
 });

@@ -157,7 +157,7 @@ body {
 
 .circo-texto {
     color: var(--font-color-red-light);
-    font-size: .88rem;
+    font-size: .92rem;
     line-height: 1.6;
     font-weight: 600;
     margin-bottom: 1.5rem;
@@ -893,4 +893,74 @@ body {
         padding: 6px 12px;
         font-size: 10px;
     }
+}
+
+/* ========================================
+   BOTÃO VOLTAR AO TOPO
+======================================== */
+
+#btn-topo {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border: none;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+/* Botão visível */
+
+#btn-topo.visivel {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* ÍCONE VOLTAR AO TOPO */
+
+#btn-topo i {
+    font-size: 35px;
+    color: #930e0e;
+    transition: 0.3s ease;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 425px) {
+  #btn-topo {
+    width: 30px;
+    height: 30px;
+
+    bottom: 20px;
+    right: 20px;
+
+    font-size: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  #btn-topo {
+    width: 20px;
+    height: 20px;
+
+    bottom: 20px;
+    right: 20px;
+
+    font-size: 10px;
+  }
 }

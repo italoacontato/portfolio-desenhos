@@ -179,6 +179,8 @@ const avatarData = {
       { id: "boca_6", path: "img/assets/boca/BOCA 6.webp", thumb: "img/assets/boca/BOCA 6.webp" },
       { id: "boca_7", path: "img/assets/boca/BOCA 7.webp", thumb: "img/assets/boca/BOCA 7.webp" },
       { id: "boca_8", path: "img/assets/boca/BOCA 8.webp", thumb: "img/assets/boca/BOCA 8.webp" },
+      { id: "boca_8", path: "img/assets/boca/BOCA 9.webp", thumb: "img/assets/boca/BOCA 9.webp" },
+      { id: "boca_8", path: "img/assets/boca/BOCA 10.webp", thumb: "img/assets/boca/BOCA 10.webp" }
     ]
   },
   olhos: {
@@ -193,6 +195,9 @@ const avatarData = {
       { id: "olho_6", path: "img/assets/olho/OLHO 6.webp", thumb: "img/assets/olho/OLHO 6.webp" },
       { id: "olho_7", path: "img/assets/olho/OLHO 7.webp", thumb: "img/assets/olho/OLHO 7.webp" },
       { id: "olho_8", path: "img/assets/olho/OLHO 8.webp", thumb: "img/assets/olho/OLHO 8.webp" },
+      { id: "olho_8", path: "img/assets/olho/OLHO 9.webp", thumb: "img/assets/olho/OLHO 9.webp" },
+      { id: "olho_8", path: "img/assets/olho/OLHO 10.webp", thumb: "img/assets/olho/OLHO 10.webp" }
+      
     ]
   },
   nariz: {
@@ -206,6 +211,8 @@ const avatarData = {
       { id: "nariz_5", path: "img/assets/nariz/NARIZ-5.webp", thumb: "img/assets/nariz/NARIZ-5.webp" },
       { id: "nariz_6", path: "img/assets/nariz/NARIZ-7.webp", thumb: "img/assets/nariz/NARIZ-7.webp" },
       { id: "nariz_8", path: "img/assets/nariz/NARIZ-8.webp", thumb: "img/assets/nariz/NARIZ-8.webp" },
+      { id: "nariz_8", path: "img/assets/nariz/NARIZ-9.webp", thumb: "img/assets/nariz/NARIZ-9.webp" },
+      { id: "nariz_8", path: "img/assets/nariz/NARIZ-10.webp", thumb: "img/assets/nariz/NARIZ-10.webp" }
     ]
   },
   cabelo: {
@@ -220,6 +227,9 @@ const avatarData = {
       { id: "cabelo_6", path: "img/assets/cabelo/CABELO 6.webp", thumb: "img/assets/cabelo/CABELO 6.webp" },
       { id: "cabelo_7", path: "img/assets/cabelo/CABELO 7.webp", thumb: "img/assets/cabelo/CABELO 7.webp" },
       { id: "cabelo_8", path: "img/assets/cabelo/CABELO 8.webp", thumb: "img/assets/cabelo/CABELO 8.webp" },
+      { id: "cabelo_8", path: "img/assets/cabelo/CABELO 9.webp", thumb: "img/assets/cabelo/CABELO 9.webp" },
+      { id: "cabelo_8", path: "img/assets/cabelo/CABELO 10.webp", thumb: "img/assets/cabelo/CABELO 10.webp" },
+      { id: "cabelo_8", path: "img/assets/cabelo/CABELO 11.webp", thumb: "img/assets/cabelo/CABELO 11.webp" }
     ]
   },
   roupa: {
@@ -234,6 +244,9 @@ const avatarData = {
       { id: "roupa_6", path: "img/assets/roupa/ROUPA 6.webp", thumb: "img/assets/roupa/ROUPA 6.webp" },
       { id: "roupa_7", path: "img/assets/roupa/ROUPA 7.webp", thumb: "img/assets/roupa/ROUPA 7.webp" },
       { id: "roupa_8", path: "img/assets/roupa/ROUPA 8.webp", thumb: "img/assets/roupa/ROUPA 8.webp" },
+      { id: "roupa_8", path: "img/assets/roupa/ROUPA 9.webp", thumb: "img/assets/roupa/ROUPA 9.webp" },
+      { id: "roupa_8", path: "img/assets/roupa/ROUPA 10.webp", thumb: "img/assets/roupa/ROUPA 10.webp" },
+      { id: "roupa_8", path: "img/assets/roupa/ROUPA 11.webp", thumb: "img/assets/roupa/ROUPA 11.webp" }
     ]
   },
   fundo: {
@@ -248,6 +261,8 @@ const avatarData = {
       { id: "fundo_6", path: "img/assets/fundo/FUNDO 6.webp", thumb: "img/assets/fundo/FUNDO 6.webp" },
       { id: "fundo_7", path: "img/assets/fundo/FUNDO 7.webp", thumb: "img/assets/fundo/FUNDO 7.webp" },
       { id: "fundo_8", path: "img/assets/fundo/FUNDO 8.webp", thumb: "img/assets/fundo/FUNDO 8.webp" },
+      { id: "fundo_8", path: "img/assets/fundo/FUNDO 9.webp", thumb: "img/assets/fundo/FUNDO 9.webp" },
+      { id: "fundo_8", path: "img/assets/fundo/FUNDO 10.webp", thumb: "img/assets/fundo/FUNDO 10.webp" }
     ]
   }
 };
@@ -419,7 +434,7 @@ document.getElementById("btn-next").addEventListener("click", () => {
 document.getElementById("btn-download").addEventListener("click", downloadAvatar);
 
 function downloadAvatar() {
-  const exportSize = 1000;
+  const exportSize = 2000;
   const canvas = document.createElement("canvas");
   canvas.width = exportSize;
   canvas.height = exportSize;
@@ -495,4 +510,33 @@ document.addEventListener("DOMContentLoaded", () => {
   if (spanAno) {
     spanAno.textContent = new Date().getFullYear();
   }
+});
+
+// ========================================
+// BOTÃO VOLTAR AO TOPO
+// ========================================
+
+const btnTopo = document.getElementById("btn-topo");
+
+// Mostrar ou esconder o botão ao rolar a página
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 300) {
+        btnTopo.classList.add("visivel");
+    } else {
+        btnTopo.classList.remove("visivel");
+    }
+
+});
+
+// Voltar ao topo suavemente
+
+btnTopo.addEventListener("click", () => {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
 });
